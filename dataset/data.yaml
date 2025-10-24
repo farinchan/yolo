@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['hidung', 'objects']
+
+roboflow:
+  workspace: labelling-test-dj3uv
+  project: my-first-project-yejrh
+  version: 3
+  license: Public Domain
+  url: https://universe.roboflow.com/labelling-test-dj3uv/my-first-project-yejrh/dataset/3
